@@ -349,8 +349,9 @@ st.markdown(
 )
 st.caption("HACKDAY 2.0 | FIN07 | DECODEP")
 st.info(
-    "Privacy-first educational prototype. Messages are analyzed locally "
-    "and are not sent to external APIs."
+    "Educational prototype. Messages are processed by this Streamlit-hosted app "
+    "and are not sent to external analysis APIs. Do not enter real OTPs, "
+    "PINs, passwords or confidential banking details."
 )
 
 
@@ -929,7 +930,7 @@ elif page == "About":
         - Urgency and guaranteed-approval warning detection
         - Suspicious URL pattern analysis
         - Explainable rule-based warning scores
-        - Local message processing
+        - Rule-based message processing by the hosted Streamlit app
         - Session-based analytics dashboard
         - Risk distribution and score trend charts
         - Regional language and warning-indicator insights
